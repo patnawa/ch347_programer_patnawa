@@ -1,0 +1,12 @@
+# Sensitive: chip database and its plaintext password — never publish
+login.dat
+login.dat.orig.bak
+login-dat-info.txt
+login.ldb
+
+# Backups / editor leftovers
+*.bak
+
+# Runtime temp/work folders
+/temp/
+/iap/
