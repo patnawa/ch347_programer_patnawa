@@ -1,5 +1,5 @@
-# Sensitive: chip database and its plaintext password — never publish
-login.dat
+# login.dat (chip database) is committed — opened by ch347.exe with a built-in
+# password. The plaintext password note stays out.
 login.dat.orig.bak
 login-dat-info.txt
 login.ldb
