@@ -21,7 +21,7 @@ and the chip database.
 - Built-in **hex editor** with Fill, Find, and Go-To
 - Per-chip **supply voltage** selection (1.8 V / 3.3 V)
 - Firmware update for the CH347 adapter, hardware info, and self-check
-- Multi-language UI (English / 简体中文 / 繁體中文)
+- English UI
 
 ![Operation menu](docs/screenshots/operation-menu.png)
 
