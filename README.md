@@ -33,6 +33,12 @@ and the chip database.
 - A **CH347T** USB adapter (USB `VID_1A86` `PID_55DB`)
 - The **CH341PAR** driver installed (included under `Driver/`)
 
+The CH347T USB programmer with a chip seated in its ZIF socket:
+
+<p align="center">
+  <img src="docs/hardware.jpg" alt="CH347T USB programmer with ZIF socket" width="420">
+</p>
+
 ---
 
 ## Installation
